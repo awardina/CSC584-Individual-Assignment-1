@@ -16,7 +16,6 @@
 %>
 
 <%
-    // Get profile information from the Servlet
     String name = escapeHtml((String) request.getAttribute("name"));
     String studentId = escapeHtml((String) request.getAttribute("studentId"));
     String programme = escapeHtml((String) request.getAttribute("programme"));
@@ -41,7 +40,6 @@
 
     <div class="website-container">
 
-        <!-- WEBSITE HEADER -->
         <header class="site-header">
 
             <div class="header-decoration">
@@ -58,7 +56,6 @@
         </header>
 
 
-        <!-- CENTERED PROFILE PAGE -->
         <main class="result-container" id="my-profile">
 
             <!-- VINTAGE DIARY CARD -->
@@ -79,7 +76,6 @@
                 </div>
 
 
-                <!-- SUBMITTED PROFILE INFORMATION -->
                 <div class="profile-information">
 
                     <div class="profile-detail">
@@ -117,7 +113,6 @@
                 </div>
 
 
-                <!-- BOTTOM DECORATION -->
                 <div class="floral-divider">
                     ✿ ───── ♡ ───── ✿
                 </div>
@@ -135,7 +130,6 @@
         </main>
 
 
-        <!-- WEBSITE FOOTER -->
         <footer class="site-footer">
 
             <p>✿ made with love ✿</p>
