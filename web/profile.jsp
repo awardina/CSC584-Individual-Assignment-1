@@ -1,7 +1,6 @@
 <%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" %>
 
 <%!
-    // Safely display submitted information
     public String escapeHtml(String value) {
         if (value == null) {
             return "";
