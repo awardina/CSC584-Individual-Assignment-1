@@ -6,8 +6,6 @@ This project is a Personal Profile Web Application developed using HTML, CSS, Ja
 
 Users can enter their personal details through an HTML form. The information is processed by a Java Servlet using the HTTP POST method and displayed on a JSP page.
 
-The website uses a vintage scrapbook-inspired design with a cream and pastel colour theme.
-
 ### Technologies Used
 - HTML5
 - CSS3
@@ -36,8 +34,6 @@ The website uses a vintage scrapbook-inspired design with a cream and pastel col
 7. Right-click the project and select Run.
 8. Fill in the personal information form.
 9. Click Submit Profile to view the submitted information.
-
-**Note:** This is an Ant-based Java Web Application. Maven is not required.
 
 ### Screenshots
 
