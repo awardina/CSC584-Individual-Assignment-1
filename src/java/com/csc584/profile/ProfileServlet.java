@@ -11,14 +11,11 @@ import javax.servlet.http.HttpServletResponse;
 public class ProfileServlet extends HttpServlet {
 
     @Override
-    protected void doPost(HttpServletRequest request,
-                          HttpServletResponse response)
+    protected void doPost(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
-        // Set character encoding for submitted information
         request.setCharacterEncoding("UTF-8");
 
-        // Get information from the HTML form
         String name = request.getParameter("name");
         String studentId = request.getParameter("studentId");
         String programme = request.getParameter("programme");
@@ -26,7 +23,6 @@ public class ProfileServlet extends HttpServlet {
         String hobbies = request.getParameter("hobbies");
         String introduction = request.getParameter("introduction");
 
-        // Pass the information to the JSP page
         request.setAttribute("name", name);
         request.setAttribute("studentId", studentId);
         request.setAttribute("programme", programme);
@@ -34,7 +30,6 @@ public class ProfileServlet extends HttpServlet {
         request.setAttribute("hobbies", hobbies);
         request.setAttribute("introduction", introduction);
 
-        // Forward the request to profile.jsp
         request.getRequestDispatcher("/profile.jsp")
                .forward(request, response);
     }
