@@ -1,6 +1,9 @@
 # CSC584 Individual Assignment 1
 ## Personal Profile Web Application
 
+Name: Aisyah Wardina
+Student ID: 2026118983
+
 ### Project Description
 This project is a Personal Profile Web Application developed using HTML, CSS, Java Servlet and JSP.
 
